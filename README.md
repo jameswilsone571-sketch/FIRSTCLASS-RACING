@@ -1,7 +1,5 @@
 # Firstclass Racing
 
-Project source repository for the Firstclass Racing website.
+Production source archive for the Firstclass Racing Next.js website.
 
-## Getting started
-
-Install dependencies and run the development server using the package scripts.
+Vercel reconstructs the source archive from the ordered base64 fragments in `archive-parts/`, extracts the project, installs dependencies and runs the Next.js production build.
