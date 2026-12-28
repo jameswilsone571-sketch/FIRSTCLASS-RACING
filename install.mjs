@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { join } from "node:path";
 
 const parts = readdirSync("archive-parts")
-  .filter(name => /^part-\\d{3}\\.b64$/.test(name))
+  .filter(name => /^part-[0-9]{3}[.]b64$/.test(name))
   .sort();
 if (parts.length !== 29) throw new Error("Expected 29 archive fragments; found " + parts.length);
 
